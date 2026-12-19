@@ -18,11 +18,11 @@ DateLuma помогает хранить дни рождения и другие
 
 ## Скриншоты
 
-<img src="screenshots/DateLuma_03_Events_List_9x16.jpg" alt="Список событий" width="160">
-<img src="screenshots/DateLuma_04_Event_Actions_9x16.jpg" alt="События и контакты" width="160">
-<img src="screenshots/DateLuma_01_Settings_9x16.jpg" alt="Настройки напоминаний" width="160">
-<img src="screenshots/DateLuma_06_Home_Screen_Widgets_9x16.jpg" alt="Виджеты событий" width="160">
-<img src="screenshots/DateLuma_02_Widget_Appearance_9x16.jpg" alt="Настройка оформления виджета" width="160">
+<p align="left"><img src="screenshots/DateLuma_03_Events_List_9x16.jpg" alt="Список событий" width="150">
+<img src="screenshots/DateLuma_04_Event_Actions_9x16.jpg" alt="События и контакты" width="150">
+<img src="screenshots/DateLuma_01_Settings_9x16.jpg" alt="Настройки напоминаний" width="150">
+<img src="screenshots/DateLuma_06_Home_Screen_Widgets_9x16.jpg" alt="Виджеты событий" width="150">
+<img src="screenshots/DateLuma_02_Widget_Appearance_9x16.jpg" alt="Настройка оформления виджета" width="150"></p>
 
 ## Скачать
 
