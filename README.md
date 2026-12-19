@@ -1,3 +1,4 @@
+![Логотип DateLuma](dateluma-logo.png)
 # DateLuma
 
 DateLuma — Дни рождения, календарь событий и напоминаний.
