@@ -1,4 +1,4 @@
-<p align="left"><img src="dateluma-logo2.png" alt="Логотип DateLuma" width="120"></p>
+<p align="left"><img src="dateluma-logo.png" alt="Логотип DateLuma" width="120"></p>
 
 # DateLuma
 
