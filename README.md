@@ -26,7 +26,11 @@ DateLuma помогает хранить дни рождения и другие
 
 ## Скачать
 
-[Скачать APK последней версии](https://github.com/ApplicationLuma/DateLuma/releases/latest)
+Актуальная версия — **DateLuma 1.0.1**
+
+[Скачать APK](https://github.com/ApplicationLuma/DateLuma/releases/download/v1.0.1/DateLuma_1.0.1.apk)
+
+[Все версии](https://github.com/ApplicationLuma/DateLuma/releases)
 
 ## Политика конфиденциальности
 
